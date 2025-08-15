@@ -1,0 +1,11 @@
+id,season,city,date,team1,team2,toss_winner,toss_decision,result,dl_applied,winner,win_by_runs,win_by_wickets,player_of_match,venue,umpire1,umpire2,umpire3
+1,2008,Bangalore,2008-04-18,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,normal,0,Chennai Super Kings,0,0,0,M Chinnaswamy Stadium,Asad Rauf,Mark Benson,
+2,2008,Kolkata,2008-04-19,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,0,0,Eden Gardens,Mark Benson,Steve Bucknor,
+3,2008,Mumbai,2008-04-20,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,normal,0,Chennai Super Kings,0,0,0,Wankhede Stadium,Simon Taufel,Steve Bucknor,
+4,2008,Delhi,2008-04-21,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,normal,0,Rajasthan Royals,0,0,0,Feroz Shah Kotla,Asad Rauf,Mark Benson,
+5,2008,Chandigarh,2008-04-22,Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,bat,normal,0,Chennai Super Kings,0,0,0,Punjab Cricket Association Stadium,Mark Benson,Steve Bucknor,
+6,2008,Hyderabad,2008-04-23,Deccan Chargers,Delhi Daredevils,Deccan Chargers,bat,normal,0,Delhi Daredevils,0,0,0,Rajiv Gandhi International Stadium,Simon Taufel,Asad Rauf,
+7,2008,Bangalore,2008-04-24,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,0,0,M Chinnaswamy Stadium,Steve Bucknor,Mark Benson,
+8,2008,Chennai,2008-04-25,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,normal,0,Chennai Super Kings,0,0,0,M A Chidambaram Stadium,Asad Rauf,Simon Taufel,
+9,2008,Jaipur,2008-04-26,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals,bat,normal,0,Rajasthan Royals,0,0,0,Sawai Mansingh Stadium,Mark Benson,Steve Bucknor,
+10,2008,Mumbai,2008-04-27,Mumbai Indians,Deccan Chargers,Mumbai Indians,bat,normal,0,Mumbai Indians,0,0,0,Wankhede Stadium,Simon Taufel,Asad Rauf
